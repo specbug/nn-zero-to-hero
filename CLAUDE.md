@@ -7,6 +7,7 @@ The owner writes every notebook and note. Claude only handles structure, syncing
 - Never change the content of a notebook or note: no reformatting, no clearing outputs, no typo fixes, no re-serialising the JSON. Commit the bytes exactly as they come from Drive.
 - Never push to `main`. Push to the session's working branch and open a pull request; the owner merges.
 - Never put a Drive or Colab link to the owner's working copy in the repo. The repo is public; those links are for chat only.
+- Never schedule check-ins, reminders or polling (no `send_later`, scheduled tasks or loops), including the PR "safety-net" check-ins. Act only when the owner writes or a GitHub event arrives.
 
 ## Layout
 
