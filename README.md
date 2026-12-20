@@ -15,13 +15,3 @@ My walkthrough of Andrej Karpathy's [Neural Networks: Zero to Hero](https://karp
 | 7 | Let's build GPT, from scratch | — | — | — |
 | 8 | Let's build the GPT tokenizer | — | — | — |
 | 9 | Let's reproduce GPT-2 (124M) | — | — | — |
-
-## Layout
-
-- One folder per lecture, numbered in course order: `NN-topic/`.
-- A lecture's notebooks, notes, exercises and replications live in its folder.
-- Notebooks are committed exactly as written, outputs included. Nothing in them is edited after the fact.
-
-## How notebooks get here
-
-Notebooks are written in Google Colab and saved here with Colab's **File → Save a copy in GitHub**, into their lecture folder. Claude Code keeps the layout and this README in order, through pull requests.
