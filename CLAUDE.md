@@ -16,7 +16,7 @@ The owner writes every notebook and note, and saves notebooks here from Colab. C
   `01-micrograd`, `02-makemore`, `03-makemore-mlp`, `04-makemore-batchnorm`, `05-makemore-backprop-ninja`, `06-makemore-wavenet`, `07-gpt`, `08-gpt-tokenizer`, `09-gpt2-reproduction`.
 - A notebook's file name is whatever the owner saved it as (lecture 1 is `01-micrograd/01_micrograd.ipynb`). Only one copy of each notebook lives in the repo.
 - The README is the intro line and the Lectures table, nothing else: no process explanations, disclaimers or sections about how the repo is maintained.
-- Each lecture's row in the README's Lectures table has the folder link, an Open in Colab link to the notebook's path on `main` (`https://colab.research.google.com/github/specbug/nn-zero-to-hero/blob/main/<path>`), and a Status: `In progress` once the owner starts it, `Done` when they say it is finished.
+- Each lecture's row in the README's Lectures table has the folder link, an Open in Colab link for each of its notebooks on `main` (`https://colab.research.google.com/github/specbug/nn-zero-to-hero/blob/main/<path>`, shown as `[Lecture](…) · [Exercises](…)`), and a Status: `In progress` once the owner starts it, `Done` when they say it is finished.
 
 ## After the owner saves from Colab
 
