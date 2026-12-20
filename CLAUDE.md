@@ -24,7 +24,9 @@ The source is the Google Drive folder titled `nn-zero-to-hero` in the owner's My
 2. For each `NN-*.ipynb`, call `download_file_content`. The bytes are saved to a file under the session's `tool-results` directory. `cp` that file to `NN-topic/<title>`. Never open and re-save it.
 3. Check that it parses: `python3 -c "import json,sys; json.load(open(sys.argv[1]))" <path>`. If it doesn't, stop and tell the owner.
 4. If `git status` shows no change, say so and stop.
-5. Commit (`Sync 01-micrograd from Colab`), push, and open a PR, or add to the PR that is already open for the working branch.
+5. Commit (`Sync 01-micrograd from Colab`) and push. Each lecture gets its own PR: add to an open PR only if it is for the same lecture, otherwise open a new one.
+   - If the working branch's PR has merged, restart the branch from `main` first.
+   - If an earlier lecture's PR is still open, put the new lecture on its own branch (`claude/NN-topic`) cut from that PR's branch, so the README changes stack, and open its PR against `main`. Its diff shrinks to the new lecture alone once the earlier PR merges.
 
 Only what Colab has saved to Drive is visible. Colab autosaves every few minutes; Ctrl/Cmd+S saves immediately.
 
