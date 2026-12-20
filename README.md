@@ -4,9 +4,9 @@ My walkthrough of Andrej Karpathy's [Neural Networks: Zero to Hero](https://karp
 
 ## Lectures
 
-| # | Lecture | Folder | Notebook | Status |
+| # | Lecture | Folder | Notebooks | Status |
 |---|---|---|---|---|
-| 1 | Building micrograd: neural networks and backpropagation | [`01-micrograd`](01-micrograd/) | [Open in Colab](https://colab.research.google.com/github/specbug/nn-zero-to-hero/blob/main/01-micrograd/01_micrograd.ipynb) | Done |
+| 1 | Building micrograd: neural networks and backpropagation | [`01-micrograd`](01-micrograd/) | [Lecture](https://colab.research.google.com/github/specbug/nn-zero-to-hero/blob/main/01-micrograd/01_micrograd.ipynb) · [Exercises](https://colab.research.google.com/github/specbug/nn-zero-to-hero/blob/main/01-micrograd/micrograd_exercises.ipynb) | Done |
 | 2 | Building makemore: intro to language modeling | — | — | In progress |
 | 3 | makemore part 2: MLP | — | — | — |
 | 4 | makemore part 3: activations, gradients, BatchNorm | — | — | — |
