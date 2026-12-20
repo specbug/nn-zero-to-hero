@@ -14,7 +14,7 @@ The owner writes every notebook and note. Claude only handles structure, syncing
 - One top-level folder per lecture, numbered in course order:
   `01-micrograd`, `02-makemore`, `03-makemore-mlp`, `04-makemore-batchnorm`, `05-makemore-backprop-ninja`, `06-makemore-wavenet`, `07-gpt`, `08-gpt-tokenizer`, `09-gpt2-reproduction`.
 - A file keeps its Drive title as its filename and goes into the folder whose number matches its `NN-` prefix (`01-exercises.ipynb` goes to `01-micrograd/`).
-- When a lecture folder first appears, fill in its row of the Lectures table in `README.md`: the folder link, and an Open in Colab link to the notebook on `main` (`https://colab.research.google.com/github/specbug/nn-zero-to-hero/blob/main/<path>`).
+- When a lecture folder first appears, fill in its row of the Lectures table in `README.md`: the folder link, an Open in Colab link to the notebook on `main` (`https://colab.research.google.com/github/specbug/nn-zero-to-hero/blob/main/<path>`), and Status `In progress`. Set Status to `Done` when the owner says the lecture is finished.
 
 ## Sync (when the owner says "sync")
 
