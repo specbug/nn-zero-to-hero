@@ -6,8 +6,8 @@ My walkthrough of Andrej Karpathy's [Neural Networks: Zero to Hero](https://karp
 
 | # | Lecture | Folder | Notebook | Status |
 |---|---|---|---|---|
-| 1 | Building micrograd: neural networks and backpropagation | [`01-micrograd`](01-micrograd/) | [Open in Colab](https://colab.research.google.com/github/specbug/nn-zero-to-hero/blob/main/01-micrograd/01-micrograd.ipynb) | Done |
-| 2 | Building makemore: intro to language modeling | — | — | — |
+| 1 | Building micrograd: neural networks and backpropagation | [`01-micrograd`](01-micrograd/) | [Open in Colab](https://colab.research.google.com/github/specbug/nn-zero-to-hero/blob/main/01-micrograd/01_micrograd.ipynb) | Done |
+| 2 | Building makemore: intro to language modeling | — | — | In progress |
 | 3 | makemore part 2: MLP | — | — | — |
 | 4 | makemore part 3: activations, gradients, BatchNorm | — | — | — |
 | 5 | makemore part 4: becoming a backprop ninja | — | — | — |
@@ -24,4 +24,4 @@ My walkthrough of Andrej Karpathy's [Neural Networks: Zero to Hero](https://karp
 
 ## How notebooks get here
 
-Notebooks are written in Google Colab and saved to Google Drive. Claude Code pulls the saved copies from Drive and commits them here unchanged, through pull requests.
+Notebooks are written in Google Colab and saved here with Colab's **File → Save a copy in GitHub**, into their lecture folder. Claude Code keeps the layout and this README in order, through pull requests.
